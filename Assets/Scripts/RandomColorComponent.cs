@@ -17,7 +17,7 @@ public class RandomColorComponent : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.R))
         {
-           ActualColor.color = new Color(Random.value, Random.value, Random.value);  
+            
             
             //aqui queria probar como funcionaba con otras propiedades, como la rotacion, o la escala
            transform.localScale += new Vector3(expantion, expantion, 0);
@@ -30,7 +30,7 @@ public class RandomColorComponent : MonoBehaviour
         { 
 
             transform.localScale -= new Vector3(expantion, expantion, 0);
-
+            ActualColor.color = new Color(Random.value, Random.value, Random.value);
         }
 
     }

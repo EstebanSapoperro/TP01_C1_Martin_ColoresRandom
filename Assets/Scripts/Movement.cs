@@ -3,6 +3,8 @@ using UnityEngine;
 public class Movement : MonoBehaviour
 {
     [SerializeField] private float velocity = 10.0f;
+
+    private float rotation = 10f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -24,6 +26,14 @@ public class Movement : MonoBehaviour
 
         if (Input.GetKey(KeyCode.A))
             transform.localPosition += new Vector3(-velocity * Time.deltaTime, 0, 0);
+
+        if (Input.GetKeyDown(KeyCode.E))
+            transform.Rotate(new Vector3(0, 0, rotation));
+
+        if (Input.GetKeyDown(KeyCode.Q))
+            transform.Rotate(new Vector3(0,0, -rotation));
+
+
 
     }
 }
